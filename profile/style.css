@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+}
+header {
+    height: 100px;
+    background: orange;
+    width: 100%;
+}
+.header_top {
+    height: 25px;
+    width: 100%;
+    background: red;
+}
+.header_top_left {
+    height: 25px;
+    width: auto;
+    position: absolute;
+}
+.header_top_right {
+    height: 25px;
+    width: auto;
+    position: absolute;
+    right: 200px;
+}
+li {
+    display: inline;
+    padding: 5px;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
